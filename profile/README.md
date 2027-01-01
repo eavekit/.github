@@ -32,7 +32,13 @@
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-login"><img src="img/login.svg" width="64" alt=""></a><br><b>登录</b><br>无密码登录后台</td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-access"><img src="img/access.svg" width="64" alt=""></a><br><b>权限</b><br>按角色管理<br>用户权限</td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-sso"><img src="img/sso.svg" width="64" alt=""></a><br><b>单点登录</b><br>一个账号，<br>登录多个应用</td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-visitor"><img src="img/visitor.svg" width="64" alt=""></a><br><b>访客登录</b><br>邮箱验证码<br>或 GitHub</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-safety"><img src="img/safety.svg" width="64" alt=""></a><br><b>安全防护</b><br>限频、封禁<br>和操作记录</td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-security"><img src="img/security.svg" width="64" alt=""></a><br><b>安全中心</b><br>识别可疑访问，<br>记录并告警</td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-backup"><img src="img/backup.svg" width="64" alt=""></a><br><b>备份</b><br>加密备份，<br>定期恢复演练</td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/eavekit/eavekit-plugin-alerts"><img src="img/alerts.svg" width="64" alt=""></a><br><b>告警</b><br>发现异常，<br>及时通知</td>
 </tr>
@@ -42,11 +48,14 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="https://github.com/eavekit/eavekit-plugin-writing"><img src="img/writing.svg" width="64" alt=""></a><br><b>写作</b><br>编辑文章，<br>自动保存草稿</td>
-<td align="center" valign="top" width="20%"><a href="https://github.com/eavekit/eavekit-plugin-publish"><img src="img/publish.svg" width="64" alt=""></a><br><b>发布</b><br>将内容提交<br>到 GitHub</td>
-<td align="center" valign="top" width="20%"><a href="https://github.com/eavekit/eavekit-plugin-deploy"><img src="img/deploy.svg" width="64" alt=""></a><br><b>网站上线</b><br>发布新版本，<br>支持回退</td>
-<td align="center" valign="top" width="20%"><a href="https://github.com/eavekit/eavekit-plugin-comments"><img src="img/comments.svg" width="64" alt=""></a><br><b>评论</b><br>审核、回复<br>和封禁</td>
-<td align="center" valign="top" width="20%"><a href="https://github.com/eavekit/eavekit-plugin-sponsor"><img src="img/sponsor.svg" width="64" alt=""></a><br><b>赞助名单</b><br>同步爱发电赞助</td>
+<td align="center" valign="top" width="33.333333333333336%"><a href="https://github.com/eavekit/eavekit-plugin-writing"><img src="img/writing.svg" width="64" alt=""></a><br><b>写作</b><br>编辑文章，<br>自动保存草稿</td>
+<td align="center" valign="top" width="33.333333333333336%"><a href="https://github.com/eavekit/eavekit-plugin-publish"><img src="img/publish.svg" width="64" alt=""></a><br><b>发布</b><br>将内容提交<br>到 GitHub</td>
+<td align="center" valign="top" width="33.333333333333336%"><a href="https://github.com/eavekit/eavekit-plugin-deploy"><img src="img/deploy.svg" width="64" alt=""></a><br><b>网站上线</b><br>发布新版本，<br>支持回退</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33.333333333333336%"><a href="https://github.com/eavekit/eavekit-plugin-comments"><img src="img/comments.svg" width="64" alt=""></a><br><b>评论</b><br>审核、回复<br>和封禁</td>
+<td align="center" valign="top" width="33.333333333333336%"><a href="https://github.com/eavekit/eavekit-plugin-collect"><img src="img/collect.svg" width="64" alt=""></a><br><b>收集</b><br>接收软件用户<br>自愿提交的内容</td>
+<td align="center" valign="top" width="33.333333333333336%"><a href="https://github.com/eavekit/eavekit-plugin-sponsor"><img src="img/sponsor.svg" width="64" alt=""></a><br><b>赞助名单</b><br>同步爱发电赞助</td>
 </tr>
 </table>
 
