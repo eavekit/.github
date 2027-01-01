@@ -25,7 +25,7 @@
 
 ## 插件
 
-最新版本、要求的框架版本和完整清单，以[插件目录](https://github.com/eavekit/awesome-eavekit)为准。插件管理默认从那里检查更新。
+最新版本、要求的框架版本和完整清单，以[插件目录](https://github.com/eavekit/awesome-eavekit)为准。也可以在[官网插件页](https://www.muyangplus.top/projects/eavekit/plugins/)搜索和查看截图。插件管理默认从那里检查更新。
 
 ### 登录和安全
 
